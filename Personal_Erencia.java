@@ -12,7 +12,7 @@ public class Personal_Erencia extends Personal{
        public void calcularSalario(){
         System.out.println("Salario base: "+this.salario);
         System.out.println("Bono: "+this.bono);
-        System.out.println("Total: "+this.salario+this.bono);
+        System.out.println("Total: "+(this.salario+this.bono));
     }
     public void nombre(){
         System.out.println("Nombre: "+this.nombre);
